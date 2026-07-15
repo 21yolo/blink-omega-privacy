@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blink Omega — Privacy Policy</title>
+</head>
+<body>
+<style>
+  :root {
+    --bg: #F5F7FA;
+    --surface: #FFFFFF;
+    --ink: #141922;
+    --muted: #58606E;
+    --faint: #79828F;
+    --line: #E4E8ED;
+    --accent: #2A55E0;
+    --accent-ink: #1E3FB0;
+    --accent-soft: #EBF0FE;
+    --accent-line: #C9D6FB;
+    --shadow: 0 1px 2px rgba(20,25,34,.04), 0 6px 24px rgba(20,25,34,.06);
+    --mono: ui-monospace, "SF Mono", "Cascadia Code", "Segoe UI Mono", Menlo, Consolas, monospace;
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0D1016;
+      --surface: #151A22;
+      --ink: #E8ECF3;
+      --muted: #9BA4B2;
+      --faint: #77808E;
+      --line: #242B36;
+      --accent: #7E9BFF;
+      --accent-ink: #A9BEFF;
+      --accent-soft: #172034;
+      --accent-line: #2C3A5C;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 30px rgba(0,0,0,.35);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #F5F7FA; --surface: #FFFFFF; --ink: #141922; --muted: #58606E; --faint: #79828F;
+    --line: #E4E8ED; --accent: #2A55E0; --accent-ink: #1E3FB0; --accent-soft: #EBF0FE;
+    --accent-line: #C9D6FB; --shadow: 0 1px 2px rgba(20,25,34,.04), 0 6px 24px rgba(20,25,34,.06);
+  }
+  :root[data-theme="dark"] {
+    --bg: #0D1016; --surface: #151A22; --ink: #E8ECF3; --muted: #9BA4B2; --faint: #77808E;
+    --line: #242B36; --accent: #7E9BFF; --accent-ink: #A9BEFF; --accent-soft: #172034;
+    --accent-line: #2C3A5C; --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 30px rgba(0,0,0,.35);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px; line-height: 1.65;
+    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 4rem 1.5rem 5rem; }
+
+  header.doc { border-bottom: 1px solid var(--line); padding-bottom: 2rem; margin-bottom: 2.25rem; }
+  .brand {
+    display: inline-flex; align-items: center; gap: .55rem;
+    font-size: .8rem; font-weight: 600; letter-spacing: .02em; color: var(--muted);
+    margin-bottom: 1.4rem;
+  }
+  .brand .dot {
+    width: 12px; height: 12px; border-radius: 50%;
+    background: radial-gradient(circle at 32% 30%, var(--accent), var(--accent-ink));
+    box-shadow: 0 0 0 4px var(--accent-soft);
+  }
+  h1 {
+    font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1.08; font-weight: 720;
+    letter-spacing: -.025em; margin: 0 0 .75rem; text-wrap: balance;
+  }
+  .lede { font-size: 1.12rem; color: var(--muted); margin: 0; max-width: 60ch; text-wrap: pretty; }
+  .updated {
+    margin-top: 1.5rem; font-family: var(--mono); font-size: .8rem;
+    color: var(--faint); letter-spacing: .01em;
+  }
+
+  .callout {
+    background: var(--accent-soft); border: 1px solid var(--accent-line);
+    border-radius: 14px; padding: 1.35rem 1.5rem; margin: 0 0 2.75rem;
+    box-shadow: var(--shadow);
+  }
+  .callout .eyebrow { color: var(--accent-ink); }
+  .callout p { margin: .5rem 0 0; font-size: 1.05rem; color: var(--ink); }
+  .callout strong { font-weight: 680; }
+
+  section { margin-bottom: 2.5rem; }
+  .eyebrow {
+    display: block; font-size: .72rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: .11em; color: var(--accent); margin-bottom: .5rem;
+  }
+  h2 {
+    font-size: 1.32rem; font-weight: 660; letter-spacing: -.012em;
+    margin: 0 0 .6rem; text-wrap: balance;
+  }
+  p { margin: 0 0 1rem; max-width: 66ch; }
+  p:last-child { margin-bottom: 0; }
+  a { color: var(--accent-ink); text-decoration: underline; text-underline-offset: 2px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  code {
+    font-family: var(--mono); font-size: .84em;
+    background: var(--accent-soft); color: var(--accent-ink);
+    padding: .1em .4em; border-radius: 5px; border: 1px solid var(--accent-line);
+    white-space: nowrap;
+  }
+
+  ul.clean { list-style: none; margin: 0; padding: 0; }
+  ul.clean li {
+    position: relative; padding-left: 1.6rem; margin-bottom: .7rem; max-width: 64ch;
+  }
+  ul.clean li::before {
+    content: ""; position: absolute; left: 0; top: .62em;
+    width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+  }
+  ul.never li::before {
+    content: "×"; top: 0; left: .05rem; width: auto; height: auto; border-radius: 0;
+    background: none; color: var(--accent); font-weight: 800; font-size: 1.1rem; line-height: 1.5;
+  }
+
+  .table-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow); }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); font-size: .96rem; }
+  th, td { text-align: left; padding: .8rem 1rem; vertical-align: top; border-bottom: 1px solid var(--line); }
+  tr:last-child td { border-bottom: none; }
+  thead th {
+    font-size: .72rem; text-transform: uppercase; letter-spacing: .09em;
+    color: var(--faint); font-weight: 700; background: var(--bg);
+  }
+  td.perm { font-family: var(--mono); font-size: .82rem; color: var(--accent-ink); white-space: nowrap; }
+
+  footer.doc {
+    margin-top: 3.5rem; padding-top: 1.75rem; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: .95rem;
+  }
+  footer.doc a { color: var(--accent-ink); }
+  .fnote { color: var(--faint); font-size: .85rem; margin-top: 1rem; }
+</style>
+
+<div class="wrap">
+  <header class="doc">
+    <span class="brand"><span class="dot" aria-hidden="true"></span> Blink Omega</span>
+    <h1>Privacy Policy</h1>
+    <p class="lede">Blink Omega is a proxy‑switching extension for Google Chrome. This policy explains, plainly, what it does and does not do with your information.</p>
+    <p class="updated">Last updated: July 2026</p>
+  </header>
+
+  <div class="callout">
+    <span class="eyebrow">The short version</span>
+    <p><strong>Blink Omega collects nothing.</strong> It sends no data to the developer or any third party — no analytics, no tracking, no ads. Your settings live on your own device, and are only ever uploaded if <em>you</em> turn on sync, and then only to <em>your own</em> account.</p>
+  </div>
+
+  <section>
+    <span class="eyebrow">What it is</span>
+    <h2>About this extension</h2>
+    <p>Blink Omega lets you define proxy‑server profiles and rules and switch your browser's proxy between them. It is an open‑source fork of <a href="https://github.com/zero-peak/ZeroOmega" target="_blank" rel="noopener">ZeroOmega</a> and runs entirely inside your browser. It is not a proxy, VPN, or network service — it only applies the proxy settings you choose.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Data collection</span>
+    <h2>Information the developer collects: none</h2>
+    <p>The developer of Blink Omega receives <strong>no data of any kind</strong> from the extension. There are no analytics, telemetry, crash reporters, advertising SDKs, tracking pixels, or "phone‑home" endpoints anywhere in the code.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">On your device</span>
+    <h2>What is stored locally</h2>
+    <p>Your configuration is saved in your browser's local storage on your own computer:</p>
+    <ul class="clean">
+      <li>Proxy profiles (server address, port, protocol)</li>
+      <li>Switching rules and any rule‑list / PAC settings</li>
+      <li>Proxy usernames and passwords, if you enter them</li>
+    </ul>
+    <p>This information never leaves your device unless you deliberately enable the optional sync feature described below.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Optional feature</span>
+    <h2>GitHub Gist sync</h2>
+    <p>Blink Omega includes an <strong>optional, off‑by‑default</strong> feature to sync your settings across your own devices. If you enable it and supply your own GitHub access token, your configuration — including any saved proxy credentials — is uploaded to a private ("secret") Gist in <em>your own</em> GitHub account, over <code>api.github.com</code>.</p>
+    <p>This data is stored only under your GitHub account and your control. The developer never receives it and has no access to it. You can disable sync at any time. Note that anyone who has the Gist's URL can read its contents, so keep that URL and token private.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Network activity</span>
+    <h2>Rule lists and proxy connections</h2>
+    <p>If you configure a profile with a rule‑list or PAC address, the extension downloads that file from the URL <em>you</em> entered, on a schedule, to keep your rules current. It only requests the address you chose and sends no personal data.</p>
+    <p>When you select a proxy, your browsing is routed through the proxy server you configured. Blink Omega does not read, log, or transmit the contents of your traffic — it only applies your chosen proxy settings, and hands your saved proxy credentials to the browser solely to authenticate to your own proxy.</p>
+  </section>
+
+  <section>
+    <span class="eyebrow">Permissions</span>
+    <h2>Why each permission is requested</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Permission</th><th>Why it is needed</th></tr></thead>
+        <tbody>
+          <tr><td class="perm">proxy</td><td>To set and switch the browser's proxy configuration — the extension's core function.</td></tr>
+          <tr><td class="perm">&lt;all_urls&gt;</td><td>A proxy switcher must decide the correct proxy for a request to any site, so access can't be limited to specific hosts. No content scripts run and page content is never read.</td></tr>
+          <tr><td class="perm">webRequest,<br>webRequestAuthProvider</td><td>To answer a proxy's login challenge with the credentials you saved for it, and to show proxy status in the optional network‑monitor popup.</td></tr>
+          <tr><td class="perm">tabs</td><td>To show the active tab's proxy status and open the options and network pages.</td></tr>
+          <tr><td class="perm">storage,<br>unlimitedStorage</td><td>To store your profiles and rules locally on your device.</td></tr>
+          <tr><td class="perm">alarms</td><td>To schedule periodic updates of the rule‑list subscriptions you configure.</td></tr>
+          <tr><td class="perm">contextMenus</td><td>To provide the right‑click toolbar actions (quick switch, network monitor, temporary rules, reload).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow">Commitments</span>
+    <h2>What Blink Omega never does</h2>
+    <ul class="clean never">
+      <li>Never sends your data to the developer or any third party</li>
+      <li>Never uses analytics, trackers, advertising, or telemetry</li>
+      <li>Never sells or shares your information</li>
+      <li>Never loads or executes remote code</li>
+      <li>Never inspects or records the contents of your web traffic</li>
+    </ul>
+  </section>
+
+  <section>
+    <span class="eyebrow">Security &amp; licensing</span>
+    <h2>Handling and code</h2>
+    <p>Because the browser's proxy API needs them at connection time, proxy passwords are stored locally in plain form, as is standard for proxy tools — so keep your device secured. Enabling sync sends this data only to your own account. Blink Omega is free and open‑source software, licensed under the GNU General Public License v3.</p>
+  </section>
+
+  <footer class="doc">
+    <p><strong>Changes.</strong> If this policy is updated, the "Last updated" date above will change to reflect the current version.</p>
+    <p><strong>Contact.</strong> Questions about this policy or the extension: <a href="mailto:tatty-bourbon0h@icloud.com">tatty-bourbon0h@icloud.com</a>.</p>
+    <p class="fnote">Blink Omega — a Chrome proxy switcher, forked from the ZeroOmega open‑source project.</p>
+  </footer>
+</div>
+
+</body>
+</html>
